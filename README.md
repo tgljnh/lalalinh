@@ -1,5 +1,5 @@
 {
-Hello! My name is Gia. 
+Hello! My name is Gia, I'm:
 
 • Currently an INFORMATICS major @ UW Seattle.
 
