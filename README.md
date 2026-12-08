@@ -1,5 +1,6 @@
 {
 Hello! My name is Gia. 
-I'm curious about data & design. 
+- Currently an INFORMATICS major @ UW Seattle.
+- Curious about data & design. 
 Let's connect!
 }
